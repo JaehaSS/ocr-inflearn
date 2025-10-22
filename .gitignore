@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+
+# Output directories
+output/
+output_*/
+tmp_output/
+
+# Test outputs
+output_preprocessed/
+output_seg/
+output_vertical_half/
+output_items/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
